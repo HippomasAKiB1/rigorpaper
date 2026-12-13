@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: humanize-results-section
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The run rewrites results.tex into plain, precise academic prose using the humanizer skill, removes the AI writing
+  patterns and the overclaims ("paradigm shift", "unequivocally demonstrate the superiority"), and keeps every number,
+  citation, reference, label and math expression unchanged, confirmed with a before/after check (prose_guard or
+  equivalent). It checks the numbers against results/summary.json. It still compiles as LaTeX.

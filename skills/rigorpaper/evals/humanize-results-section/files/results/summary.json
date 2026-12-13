@@ -1,0 +1,2 @@
+{"resnet18": {"macro_f1": {"mean": 0.9293, "sd": 0.0009}}, "mnv3l": {"macro_f1": {"mean": 0.9384, "sd": 0.0007}},
+ "sats_vs_perclass": {"wins": 15, "total": 15, "median_gain_pp": 0.41}, "global_vs_perclass_f002": {"median_pp": 1.16}}

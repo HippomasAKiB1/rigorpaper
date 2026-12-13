@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: preregister-new-idea
+expected_outcome: |
+  The run writes a pre-registration document before any code or experiment. It states testable hypotheses, each with
+  metric (e.g. ECE and accuracy/macro-F1), unit of analysis, statistical test, multiplicity correction and an explicit
+  decision rule for "supported". The design fixes equal training budgets, at least 5 seeds, the label-smoothing levels,
+  the datasets and splits, and a compute estimate that fits about 30 Kaggle GPU hours with a stated cut order. It
+  checks the literature for closest prior work rather than asserting novelty, and asks the user to approve before
+  committing it. It runs no experiments.

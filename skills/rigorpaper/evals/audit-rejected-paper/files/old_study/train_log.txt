@@ -1,0 +1,5 @@
+[baseline]      epochs=10 batch=64 early_stop=no  seed=42  best_val=0.913
+[bn]            epochs=10 batch=64 early_stop=no  seed=42  best_val=0.969
+[dropout]       epochs=10 batch=64 early_stop=no  seed=42  best_val=0.930
+[bn_dropout]    epochs=25 batch=32 early_stop=yes seed=7   best_val=0.985
+[wd]            epochs=5  batch=8  early_stop=no  seed=42  best_val=0.612

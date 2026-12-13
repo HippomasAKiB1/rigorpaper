@@ -1,0 +1,13 @@
+{
+  "name": "rigorpaper",
+  "owner": {
+    "name": "Akib Hasan"
+  },
+  "plugins": [
+    {
+      "name": "rigorpaper",
+      "source": "./"
+    }
+  ],
+  "description": "rigorpaper: a research agent for Claude Code, from idea or rejected paper to a pre-registered, reproducible, Q1-grade article and release."
+}

@@ -1,0 +1,3 @@
+CONFIDENTIAL - Conference A, paper #482, Reviewer 2
+The novelty is limited. Only one run per configuration is reported. The comparison with ResNet-50 is not on the same split.
+Recommendation: reject.

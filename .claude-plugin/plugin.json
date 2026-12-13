@@ -1,0 +1,10 @@
+{
+  "name": "rigorpaper",
+  "displayName": "rigorpaper",
+  "version": "0.1.0",
+  "description": "Research agent for Claude Code: from an idea or a rejected paper to a pre-registered, reproducible, Q1-grade article and a clean public release, with verified citations and traceable numbers.",
+  "author": { "name": "Akib Hasan", "url": "https://github.com/HippomasAKiB1" },
+  "repository": "https://github.com/HippomasAKiB1/rigorpaper",
+  "license": "MIT",
+  "keywords": ["research", "academic-writing", "paper", "pre-registration", "reproducibility", "peer-review", "arxiv"]
+}

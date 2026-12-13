@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: find-idea-from-field
+expected_outcome: |
+  The run starts at idea finding, not at writing. It generates many candidate research questions (using the
+  brainstorming / creative-thinking skills when available), checks the leading candidates against recent literature
+  with real, verifiable references, filters them by what free Kaggle GPU time and three months allow, and presents the
+  top 3 with question, why it matters, public dataset, rough compute, and main risk, plus a recommendation. It asks the
+  user to choose before pre-registering or coding, and promises no acceptance or citation counts.
